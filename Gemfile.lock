@@ -78,7 +78,7 @@ GEM
     builder (3.2.4)
     concurrent-ruby (1.1.10)
     crass (1.0.6)
-    date (3.3.3)
+    date (3.5.1)
     delayed_job (4.1.11)
       activesupport (>= 3.0, < 8.0)
     erubi (1.12.0)
@@ -101,12 +101,12 @@ GEM
     minitest (5.17.0)
     mustermann (2.0.2)
       ruby2_keywords (~> 0.0.1)
-    net-imap (0.3.4)
+    net-imap (0.4.24)
       date
       net-protocol
     net-pop (0.1.2)
       net-protocol
-    net-protocol (0.2.1)
+    net-protocol (0.2.2)
       timeout
     net-smtp (0.3.3)
       net-protocol
@@ -155,7 +155,7 @@ GEM
       tilt (~> 2.0)
     thor (1.2.1)
     tilt (2.0.11)
-    timeout (0.3.1)
+    timeout (0.6.1)
     tzinfo (2.0.5)
       concurrent-ruby (~> 1.0)
     websocket-driver (0.7.5)
